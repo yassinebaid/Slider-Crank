@@ -1,0 +1,19 @@
+﻿# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*.slxc
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Editor folders
+.vscode/

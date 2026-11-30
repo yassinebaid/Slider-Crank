@@ -132,7 +132,7 @@ S=2r,\quad x_{max}=L+r,\quad x_{min}=L-r.
 
 Use separate `.m` files for reusable calculations and plotting. UI callbacks stay in `MainApp.mlapp`; do not create a separate file for every tiny callback.
 
-### Backend â€” Member 2
+### Backend â€”
 
 | Function / file | Inputs | Outputs | Responsibility |
 |---|---|---|---|
@@ -150,7 +150,7 @@ Use separate `.m` files for reusable calculations and plotting. UI callbacks sta
 
 `calculateAngularVelocity` may return a scalar for constant RPM. If nonzero alpha is supported, `generateCrankMotion` returns arrays and all downstream array dimensions must match. Avoid duplicating equations in the GUI.
 
-### Visualization â€” Members 3 and 4 coordinate
+### Visualization â€”
 
 | Function / file | Inputs | Outputs | Responsibility |
 |---|---|---|---|
@@ -159,7 +159,7 @@ Use separate `.m` files for reusable calculations and plotting. UI callbacks sta
 | `plotMotionGraphs(axP,axV,axA,results)` | three UIAxes, results | none | Plot position, velocity, acceleration versus time. |
 | `displayResults(uiHandles,results)` | UI handles, results | none | Display stroke and extrema. |
 
-### Animation â€” Member 4
+### Animation â€”
 
 | Function / file | Inputs | Outputs | Responsibility |
 |---|---|---|---|
@@ -169,7 +169,7 @@ Use separate `.m` files for reusable calculations and plotting. UI callbacks sta
 
 Do not put the kinematic equations inside the animation loop.
 
-### Analysis / export â€” Member 5
+### Analysis / export â€”
 
 | Function / file | Inputs | Outputs | Responsibility |
 |---|---|---|---|

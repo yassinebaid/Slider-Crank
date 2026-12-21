@@ -1,0 +1,2 @@
+units("mm")
+rodEye = pipe(9.5,4.2,8,segs=64) | mat("rodEye",color=(0.62,0.66,0.66),metallic=0.8,roughness=0.26)

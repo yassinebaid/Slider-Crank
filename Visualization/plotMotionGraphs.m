@@ -2,6 +2,7 @@ function indicator = plotMotionGraphs(ax,results,graphIndex)
 %PLOTMOTIONGRAPHS Draw one of the thirteen supported motion graphs.
 %   Graph index: 1-3 time histories; 4-6 versus crank angle; 7 pin path;
 %   8 rod angle; 9-13 crank-pin and rod velocity/acceleration quantities.
+legend(ax,'off');
 cla(ax);
 ax.ColorOrder=[0.10 0.72 0.96;0.98 0.62 0.22;0.25 0.82 0.58];
 ax.LineWidth=0.9;
@@ -26,7 +27,7 @@ switch graphIndex
         plot(ax,results.time,results.crankPinVelocityX,'LineWidth',1.7); hold(ax,'on');
         plot(ax,results.time,results.crankPinVelocityY,'LineWidth',1.7); hold(ax,'off');
         xlabel(ax,'Time (s)'); ylabel(ax,'Velocity (mm/s)'); title(ax,'Crank Pin Velocity Components');
-        legend(ax,{'Vx','Vy'},'Location','best');
+        legend(ax,{'Vx','Vy'},'Location','best','Color',StudioTheme.Panel,'TextColor',StudioTheme.Text);
     case 10
         plot(ax,results.time,results.crankPinSpeed,'LineWidth',1.8);
         xlabel(ax,'Time (s)'); ylabel(ax,'Speed (mm/s)'); title(ax,'Crank Pin Speed');
@@ -34,7 +35,7 @@ switch graphIndex
         plot(ax,results.time,results.crankPinAccelerationX,'LineWidth',1.7); hold(ax,'on');
         plot(ax,results.time,results.crankPinAccelerationY,'LineWidth',1.7); hold(ax,'off');
         xlabel(ax,'Time (s)'); ylabel(ax,'Acceleration (mm/s^2)'); title(ax,'Crank Pin Acceleration Components');
-        legend(ax,{'Ax','Ay'},'Location','best');
+        legend(ax,{'Ax','Ay'},'Location','best','Color',StudioTheme.Panel,'TextColor',StudioTheme.Text);
     case 12
         plot(ax,results.time,results.rodAngularVelocity,'LineWidth',1.8);
         xlabel(ax,'Time (s)'); ylabel(ax,'Angular velocity (rad/s)'); title(ax,'Connecting Rod Angular Velocity');
@@ -47,7 +48,7 @@ end
 grid(ax,'on');
 limits=ylim(ax);
 scale=max(1,max(abs(limits)));
-if diff(limits)<=100*eps(scale)
+if diff(limits)<=1e-6*scale
     center=mean(limits);
     pad=max(0.05*abs(center),1);
     ylim(ax,[center-pad center+pad]);

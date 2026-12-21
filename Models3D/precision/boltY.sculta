@@ -1,0 +1,2 @@
+units("mm")
+boltY = cyl(3.4,2.5,segs=6,axis=y) | mat("boltY",color=(0.67,0.71,0.71),metallic=0.8,roughness=0.26)

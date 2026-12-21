@@ -1,0 +1,2 @@
+units("mm")
+frame = box(340,10,70) | mat("frame",color=(0.24,0.34,0.36),metallic=0.8,roughness=0.26)

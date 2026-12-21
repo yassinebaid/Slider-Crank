@@ -1,0 +1,2 @@
+units("mm")
+bearing = pipe(14,4.2,16,segs=64) | mat("bearing",color=(0.72,0.76,0.77),metallic=0.8,roughness=0.26)

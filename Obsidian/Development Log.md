@@ -38,3 +38,14 @@ Fixed the Analysis Dashboard container to use a full-size parent grid so it fill
 
 All kinematic charts now show a live marker, dashed cursor where applicable, and highlighted progress trace during playback. Crank-pin trajectory tracks its current position. Reduced selector row spacing for high-DPI layouts.
 
+# Sculta 3D integration
+
+Sculta 0.4.7 generated separate meshes for the crank, rod, slider, pins, guide and base. The studio opens a synchronized 3D view from the Simulation tab. MATLAB R2026b batch verified viewer construction, pose updates and the studio button and Run callbacks. Physical clearances remain unvalidated. See [Sculta integration](../Docs/SCULTA_3D.md).
+
+# Emerald interface and 3D update
+
+The studio uses emerald surfaces and custom navigation. The Sculta assembly now
+includes a bearing, fasteners and ribs. Its live readout follows the simulation.
+MATLAB R2026b smoke checks verified navigation, readouts and rebuilding the
+assembly after changing the crank radius. See [3D integration](../Docs/SCULTA_3D.md).
+

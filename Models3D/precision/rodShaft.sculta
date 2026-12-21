@@ -1,0 +1,2 @@
+units("mm")
+rodShaft = cyl(4.5,136,segs=64,axis=x) | mat("rodShaft",color=(0.78,0.81,0.81),metallic=0.8,roughness=0.26)

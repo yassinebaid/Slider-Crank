@@ -1,0 +1,2 @@
+units("mm")
+rodRib = box(82.5,4,1) | mat("rodRib",color=(1,0.77,0.35),metallic=0.6)

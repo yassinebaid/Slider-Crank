@@ -37,8 +37,8 @@ yRange = 1.6*r;
 handles.guide.XData = xRange; handles.guideEdge.XData = xRange;
 handles.guide.YData = [0 0]; handles.guideEdge.YData = [0 0];
 xlim(ax,xRange); ylim(ax,[-yRange yRange]); axis(ax,'equal');
-grid(ax,'on'); ax.Color = [0.10 0.13 0.18]; ax.XColor=[0.83 0.88 0.94]; ax.YColor=ax.XColor;
-ax.GridColor=[0.38 0.45 0.54]; ax.GridAlpha=0.25;
+grid(ax,'on'); ax.Color=StudioTheme.Axes; ax.XColor=StudioTheme.Text; ax.YColor=ax.XColor;
+ax.GridColor=StudioTheme.Grid; ax.GridAlpha=0.35;
 xlabel(ax,'X (mm)'); ylabel(ax,'Y (mm)'); title(ax,'Inline Slider-Crank Mechanism','Color','w');
 if options.trail, handles.trail.Visible='on'; else, handles.trail.Visible='off'; end
 for k = 1:4

@@ -1,0 +1,2 @@
+units("mm")
+washer = pipe(7,4.2,1.2,segs=48) | mat("washer",color=(0.68,0.72,0.72),metallic=0.8,roughness=0.26)

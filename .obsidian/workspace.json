@@ -8,13 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "2fde5fc41ce9e8ac",
+            "id": "55136df6ead61e66",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -181,6 +181,49 @@
       "bases:Create new base": false
     }
   },
-  "active": "2fde5fc41ce9e8ac",
-  "lastOpenFiles": []
+  "active": "55136df6ead61e66",
+  "lastOpenFiles": [
+    "Models3D/precision/pedestalFoot.stl",
+    "Models3D/precision/pedestalFoot.sculta",
+    "Exports/precision-3d.png",
+    "Models3D/precision/preview.png",
+    "Models3D/precision/assembly.glb",
+    "Models3D/precision/assembly.sculta",
+    "Models3D/precision/washer.stl",
+    "Models3D/precision/boltZ.stl",
+    "Models3D/precision/boltY.stl",
+    "Models3D/precision/rail.stl",
+    "Models3D/precision/guideBed.stl",
+    "Models3D/precision/guideSupport.stl",
+    "Models3D/precision/longPin.stl",
+    "Exports/navigation-application.png",
+    "Exports/navigation-compare.png",
+    "Exports/navigation-analysis.png",
+    "Exports/emerald-3d.png",
+    "Exports/emerald-ui.png",
+    "Docs/SCULTA_3D.md",
+    "Models3D/generated/preview.png",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/AGENTS.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/SKILL.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/README.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/tutorials/first-part.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/reference/language-and-formats.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/reference/cli.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/reference/apis.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/how-to/units-and-mesh-processing.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/how-to/transparent-glb-materials.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/how-to/embed-wasm-js.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/how-to/deploy-http-server.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/explanation/why-sculta.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/how-to/connect-ai-agents.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/explanation/architecture.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/VERIFICATION_REPORT.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/README.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/PHASE2_LANGUAGE_ABLATION.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/PHASE1_BASELINE_REPORT.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/PHASE1_ARCHITECTURE_AUDIT.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/EXTENDED_BENCHMARK_REPORT.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/AUTORESEARCH_HILLCLIMB.md",
+    "Tools/ScultaRuntime/node_modules/sculta-3d/docs/agent-setup.md"
+  ]
 }

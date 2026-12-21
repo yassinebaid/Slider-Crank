@@ -1,0 +1,2 @@
+units("mm")
+base = box(310, 80, 8) | mat("base", color=(0.22,0.26,0.33), metallic=0.5)

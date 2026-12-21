@@ -1,0 +1,2 @@
+units("mm")
+longPin = cyl(4,30,segs=64) | mat("longPin",color=(0.79,0.82,0.82),metallic=0.8,roughness=0.26)

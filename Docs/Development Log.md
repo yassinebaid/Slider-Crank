@@ -1,5 +1,17 @@
 # Development Log
 
+## 2026-12-14 — Responsive analysis grid
+- Opened the app in the user's MATLAB R2026b GUI; the simulation started and live state readouts advanced during playback at 50 RPM.
+- Replaced manual graph axes pixel/normalized positioning with a responsive uigridlayout for the visible chart set.
+- Each reflow first hides and resets all axes to a valid grid cell, then assigns the selected charts to current rows and columns.
+- Visual check found the old dashboard axes remained clustered in the top-left; the grid-layout fix is written but needs a MATLAB relaunch for verification.
+
+## 2026-12-14 — Hidden graph and axis cleanup
+- Graph visibility now hides each plot's lines, cursors, markers, traces, and legends.
+- Chart content is clipped to its own axes, preventing curves from crossing over neighboring graphs.
+- Nearly constant plot ranges are expanded for readable ticks, including crank-pin speed.
+- The latest Obsidian vault sync is pending because the external-vault write was rejected by automatic approval review after a usage limit was reached.
+
 ## 2026-12-14 — Setup inspection
 - Listed full project tree; read README, .gitignore, and nonempty MATLAB scripts.
 - Existing folders: Analysis, Animation, Backend, Images, Tests, Visualization. Many .m files and root MainApp.mlapp are zero-byte placeholders.
@@ -83,4 +95,26 @@
 - Added moving data markers, dashed time/angle cursors, and a highlighted progress trace to all thirteen kinematic charts.
 - Crank-pin trajectory now shows its current position and swept path; component graphs track both current values.
 - Reduced graph-selector row spacing so quick-select controls fit on high-DPI displays.
+
+## Sculta 3D integration
+
+- Installed Sculta 0.4.7 locally under `Tools/ScultaRuntime` with npm scripts disabled.
+- Generated separate crank, rod, slider, pin, guide and base meshes plus an assembly preview.
+- Added a synchronized MATLAB 3D viewer and the Open Sculta 3D View button.
+- Strict Sculta exports reported watertight meshes. MATLAB R2026b batch verified viewer creation, transform update and closure; the studio button and Run callback also completed successfully.
+- MATLAB reported its timer period is rounded to millisecond precision. The 3D assembly is educational geometry; physical clearances were not validated.
+
+## Emerald interface and 3D detail
+
+- Applied a shared emerald palette to studio surfaces and replaced native tab headers with navigation buttons.
+- Added bearing, fasteners and ribs to the Sculta assembly. The synchronized 3D view displays live motion and simulation settings.
+- Updated the viewer to rebuild after geometry changes and added `Tests/checkEmeraldStudio.m` for navigation and 3D smoke checks.
+
+## Precision assembly and camera controls
+
+- Added `Models3D/generatePrecision.mjs` and `Models3D/buildPrecision.mjs` and generated the separate parts and assembly in `Models3D/precision/`.
+- Replaced the viewer's default meshes with a bearing pedestal, crank plate, tubular rod, joint eyes, slider, rails and fasteners. Added component labels and a side-oriented initial view.
+- Added Rotate, Pan, Zoom and Reset view controls. Rotate starts active.
+- MATLAB R2026b batch loaded the viewer, updated poses, invoked all four camera callbacks and closed the figure successfully. The exported model preview is in `Exports/precision-3d.png`. Mouse interaction was not tested manually.
+- The assembly remains educational geometry. Manufacturing fits and collision clearances have not been validated.
 

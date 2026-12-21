@@ -1,0 +1,2 @@
+units("mm")
+crankRib = box(21,3,1) | mat("crankRib",color=(0.43,0.85,0.94),metallic=0.6)

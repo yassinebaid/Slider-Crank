@@ -1,4 +1,5 @@
 ﻿# MATLAB temporary files
+Tools/ScultaRuntime/
 *.asv
 *.m~
 *.autosave
@@ -17,3 +18,17 @@ Desktop.ini
 
 # Editor folders
 .vscode/
+
+# MATLAB editor/build products
+*.mat~
+*.mexw64
+*.mexw32
+*.mexmaci64
+*.mexa64
+*.prj~
+*.bak
+codegen/
+
+# Generated outputs (preserve README and source assets)
+Exports/*
+!Exports/README.md

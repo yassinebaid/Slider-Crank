@@ -1,0 +1,2 @@
+units("mm")
+guideBed = box(142,6,32) | mat("guideBed",color=(0.33,0.43,0.45),metallic=0.8,roughness=0.26)

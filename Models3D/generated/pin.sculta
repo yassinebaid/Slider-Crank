@@ -1,0 +1,2 @@
+units("mm")
+pin = cyl(4, 24, segs=48) | mat("pin", color=(0.75,0.80,0.86), metallic=0.8)

@@ -1,0 +1,2 @@
+units("mm")
+rail = cyl(3,140,segs=64,axis=x) | mat("rail",color=(0.74,0.78,0.78),metallic=0.8,roughness=0.26)

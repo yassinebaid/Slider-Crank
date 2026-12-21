@@ -1,0 +1,2 @@
+units("mm")
+guide = box(140, 5, 24) | mat("guide", color=(0.28,0.34,0.43), metallic=0.6)
